@@ -1,0 +1,18 @@
+// DFA Conversion
+digraph {
+	node [shape=doublecircle]
+	B
+	D
+	E
+	node [shape=circle]
+	A [color=blue]
+	A -> B [label=a]
+	A -> C [label=b]
+	B -> B [label=a]
+	B -> D [label=b]
+	C -> E [label=a]
+	C -> C [label=b]
+	D -> E [label=a]
+	D -> D [label=b]
+	E -> E [label="a, b"]
+}
