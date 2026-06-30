@@ -1,4 +1,9 @@
+# ====================================================================
+# Sentiment Analysis Mini Project
+#
+# Video Tutorial: https://youtu.be/4YGkfAd2iXM?si=xUXxPFjfjFKy1XYR
 # Kaggle dataset: https://www.kaggle.com/datasets/kazanova/sentiment140/data
+# ====================================================================
 
 import numpy as np
 import pandas as pd
@@ -21,8 +26,8 @@ nltk.download("stopwords")
 stopword_set = set(stopwords.words('english'))
 # print(stopword_set)
 
-""" # Load data from csv file to pandas dataFrame and assign
-columns_names = ['target', 'ids', 'date', 'flag', 'user', 'text']
+# Load data from csv file to pandas dataFrame.
+""" columns_names = ['target', 'ids', 'date', 'flag', 'user', 'text']
 twitter_data = pd.read_csv(
     'data.csv', names=columns_names, encoding='ISO-8859-1', header=None) """
 
@@ -44,12 +49,12 @@ twitter_data = pd.read_csv(
 twitter_data.replace({'target': {4: 1}}, inplace=True)
 print(twitter_data['target'].value_counts()) """
 
-# Refer: https://drive.google.com/file/d/1NzMCjkytOXV-925WCgeRmzWdbCKHaVJQ/view?usp=sharing
+# Refer: https://drive.google.com/file/d/1CSCyxA73tWpiRvepc3EqSaJ56gAVlLCh/view?usp=sharing
 # Stemming is the process of reducing a word to its root word.
-# Example - actor, actress, acting are reduced to their
-# root word "act".
+# Example - playing, played, plays are reduced to their
+# root word "play".
 
-# Function for stemming
+# Porter Stemmer used for stemming.
 port_stem = PorterStemmer()
 
 
@@ -64,12 +69,14 @@ def stemming(content):
 # Column names
 columns_names = ['target', 'ids', 'date', 'flag', 'user', 'text']
 
-# Path to processed data
+# Refer: https://drive.google.com/file/d/13779-w7of-BO_Be1wymtUSK13qWHg5P4/view?usp=sharing
+# Path to processed pickle file.
 processed_file = "processed_data.pkl"
 
 """ 
-- Load raw or processed dataset.
-- Convert target "4" to "1".
+Load raw or processed dataset.
+
+Convert target "4" to "1".
    0 -> Negative tweet
    1 -> Positive tweet 
 """
@@ -89,9 +96,8 @@ else:
 twitter_data['stemmed_content'] = twitter_data['stemmed_content'].astype(
     str).fillna('')
 
-# Features and labels.
 # .values - Converts pandas Series to numpy array because many machine
-# learning libraries expect NumPy arrays.
+# learning libraries expect numpy arrays.
 x = twitter_data['stemmed_content'].values
 y = twitter_data['target'].values
 # print(x)
@@ -100,25 +106,24 @@ y = twitter_data['target'].values
 # Split the data into training and test sets.
 x_train, x_test, y_train, y_test = train_test_split(
     x, y, test_size=0.2, stratify=y, random_state=2)
-
 print(x.shape, x_train.shape, x_test.shape)
 
-# TfidfVectorizer() convert the text data into numerical feature
-# vectors that can be used as input to the machine learning model.
+# Refer: https://drive.google.com/file/d/1G6L65uCFSg9ZaXNx0FjNBobcOcCT8whh/view?usp=sharing
 vectorizer = TfidfVectorizer()
 
 # .fit_transform()
-# Learns the vocabulary (unique words) from the training data.
-# Converts training data into a numeric vector.
+# Learns the vocabulary (unique words) from the training data
+# and then convert it into a TF-IDF numerical vectors.
 x_train = vectorizer.fit_transform(x_train)
 
-# Converts test-data into vectors using the already-learned vocabulary.
+# Converts test-data into TF-IDF numerical vectors
+# using the already-learned vocabulary.
 x_test = vectorizer.transform(x_test)
 
 # print(x_train)
 # print(x_test)
 
-# Create and train Machine Learning model (Logistic Regression model).
+# Create and train model using Logistic Regression algorithm.
 model = LogisticRegression(max_iter=1000)
 model.fit(x_train, y_train)
 

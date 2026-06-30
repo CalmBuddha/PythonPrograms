@@ -3,7 +3,10 @@
 # Functions are named blocked of code
 # designed to do one specific job.
 
-# Built-in Functions in Python: https://drive.google.com/file/d/13nur0zuXJgfrSog_Ssrbc9TpKOPNpMxu/view?usp=sharing
+# Built-in Functions in Python:
+# https://drive.google.com/file/d/13nur0zuXJgfrSog_Ssrbc9TpKOPNpMxu/view?usp=sharing
+# https://drive.google.com/file/d/1b7ZWfsXwBGnWwAfjPOSPFSuhDlw02nJa/view?usp=sharing
+#
 # Different parameters in function: https://drive.google.com/file/d/16lShxId-_iqRrt-k6AFdvt-1rMF7u4z3/view?usp=sharing
 
 from functools import reduce
@@ -669,4 +672,22 @@ def fizz_buzz(num):
 print(fizz_buzz(15))  # fizz_buzz
 
 
-print('\n25.----------------------')
+# ==========================================================
+
+# nonlocal keyword can only be used inside nested function.
+def outer():
+    x = 10
+
+    def inner():
+        nonlocal x
+        x += 5
+        return x
+
+    return inner
+
+
+result = outer()
+
+print(result())
+print(result())
+

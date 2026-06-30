@@ -52,6 +52,7 @@ class Solution:
 
 strs = ["flower", "flow", "flight"]
 strs = ["cir", "car"]
+
 s = Solution()
 result = s.longestCommonPrefix(strs)
 print(result)

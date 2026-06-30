@@ -4,14 +4,13 @@
 # Learn through video:
 # Reference: https://youtu.be/jlHkDBEumP0?si=WyNcnNQvfGsotJE6
 #
-# Merge sort dry run: 
+# Merge sort dry run:
 # https://drive.google.com/file/d/1yjVNpYjksdN1O92hOUbRDLV4hrmHfhSk/view?usp=sharing
 #
 # Merge Sort Recursive method Diagram:
 # https://drive.google.com/file/d/10xIniOwPKxnu6C4wEi4ZjKGsPF72nH2o/view?usp=sharing
+#
 # =============================================================
-
-count = 0
 
 
 def merge_sort(nums):
@@ -49,6 +48,7 @@ def merge_sort(nums):
             nums[k] = right[j]
             j += 1
             k += 1
+
 
 nums = [7, 8, 4, 10, 8, 3, 1, 4]
 merge_sort(nums)

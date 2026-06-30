@@ -221,7 +221,7 @@ print(arr[0, :, 2])  # [3 6] (block 0, all rows, column 2)
 
 # ================================================================
 
-# Conditional Selection in numPy array.
+# Conditional selection in numPy array.
 
 # Refer:
 # https://drive.google.com/file/d/1ZkqY--KAYsILu2Bwwb7kbCEG-s8EGCqP/view?usp=sharing
@@ -491,7 +491,7 @@ print(np.random.rand(2, 2, 3))
 # ================================================================
 
 # np.random.randint() - Generates random integers within a specified range.
-print(np.random.randint(10, 20))
+print(np.random.randint(10, 20))  # 20 is excluded
 
 # 2D numpy array of random integers between 1 and 100.
 print(np.random.randint(1, 100, size=(3, 3)))
