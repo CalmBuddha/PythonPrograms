@@ -12,5 +12,4 @@ plt.hist(marks, bins=5, color='skyblue', edgecolor='black')
 plt.title("Histogram of Student Marks", fontsize=14, fontweight='bold')
 plt.xlabel("Marks Range")
 plt.ylabel("Number of Students")
-
 plt.show()

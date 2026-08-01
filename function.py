@@ -464,8 +464,10 @@ print(result)  # 15
 
 print('\n19. ----------------------')
 
+# Refer:
+# https://drive.google.com/file/d/1v6yu7MPb5s7ZZKxDPA4kW4HDnIRAPcru/view?usp=sharing
 
-# Zip function
+# Zip Function
 
 # Syntax -> zip(iterable1, iterable2, ..., iterableN)
 

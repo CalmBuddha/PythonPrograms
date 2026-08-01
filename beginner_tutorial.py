@@ -565,3 +565,17 @@ print('\n15. ----------------------')
 # Sequence repetition
 marks = [10] * 5
 print(marks)
+
+# ==================================================
+# match-case (similar to switch)
+# ==================================================
+
+def get_status(code):
+    match code:
+        case 200:
+            return "success"
+        case 404:
+            return "Not found"
+        case 500:
+            return "Unknown Status"
+print(get_status(200))  # success

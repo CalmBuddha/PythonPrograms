@@ -221,7 +221,25 @@ print(arr[0, :, 2])  # [3 6] (block 0, all rows, column 2)
 
 # ================================================================
 
+# .flat attribute
+
+# .flat is a NumPy array attribute that provides a 1-dimensional iterator
+# over all elements of an array, even if the original array has 
+# multiple dimensions.
+
+arr = np.array([
+    [10, 20, 30],
+    [40, 50, 60]
+])
+
+for value in arr.flat:
+    print(value, end=" ")
+# 10 20 30 40 50 60
+
+# ================================================================
+
 # Conditional selection in numPy array.
+# Boolean Indexing
 
 # Refer:
 # https://drive.google.com/file/d/1ZkqY--KAYsILu2Bwwb7kbCEG-s8EGCqP/view?usp=sharing
