@@ -1,0 +1,31 @@
+> **Carefully analyze the attached files `Diabetes_Prediction.ipynb` and `diabetes_prediction_dataset.csv`. Review the entire machine learning pipeline, including data preprocessing, feature engineering, train-test split, handling of class imbalance, model selection, hyperparameter tuning, cross-validation strategy, threshold optimization, and evaluation metrics.**
+>
+> **My goal is to achieve both Precision ≥ 0.85 and Recall ≥ 0.85 on the positive (diabetes) class while maintaining good overall model generalization (avoiding overfitting).**
+>
+> Please:
+>
+> 1. Identify the factors currently limiting the model's performance.
+> 2. Recommend whether I should:
+>
+>    * Change the machine learning algorithm,
+>    * Tune hyperparameters,
+>    * Improve preprocessing or feature engineering,
+>    * Handle class imbalance differently,
+>    * Optimize the classification threshold,
+>    * Modify the cross-validation strategy,
+>    * Or make any other improvements.
+> 3. Implement all necessary changes directly in the notebook.
+> 4. Explain why each modification improves performance.
+> 5. Compare the original and improved models using:
+>
+>    * Precision
+>    * Recall
+>    * F1-score
+>    * ROC-AUC
+>    * PR-AUC
+>    * Confusion Matrix
+>    * Cross-validation scores
+> 6. If my target (Precision ≥ 0.85 and Recall ≥ 0.85) is **not realistically achievable** with this dataset, explain why and provide the **best achievable model**, supported by evidence from the data.
+> 7. Return the complete, updated notebook code with all modifications and clearly indicate where changes were made.
+>
+> **Do not make assumptions. Base every recommendation on the dataset and notebook. If multiple models (e.g., Random Forest, XGBoost, LightGBM, CatBoost, Logistic Regression, Balanced Random Forest, etc.) should be evaluated, compare them systematically and select the best one based on cross-validation rather than a single train-test split.**
