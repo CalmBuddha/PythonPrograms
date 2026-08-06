@@ -1,7 +1,7 @@
 # ================================================================
 # Numpy array
 #
-# - Refer: 
+# - Refer:
 #   https://drive.google.com/file/d/1RL_svnyXCDYWYj9zHNPI510NrnnK85lX/view?usp=sharing
 #
 # - Array Computing:
@@ -9,13 +9,13 @@
 #
 # - np.array():
 #   https://drive.google.com/file/d/1uRCOb2_trs7u9chB15ruVhisaac1kocL/view?usp=sharing
-# 
+#
 # - np.array - It is the fundamental function in NumPy used
 #   to create arrays. It converts Python lists, tuples,
 #   or other sequences into NumPy arrays.
 #
 # - Numpy array are homogeneous.
-# 
+#
 # - Syntax: np.array(object, dtype=None)
 #
 # ================================================================
@@ -31,7 +31,7 @@ arr4 = np.array((10, 20, 30))
 print(arr4)  # [10 20 30]
 
 # Numpy array convert all element to float.
-a = np.array([1, 2, 3.5]) 
+a = np.array([1, 2, 3.5])
 print(a)  # [1.  2.  3.5]
 
 # ================================================================
@@ -147,6 +147,26 @@ print(arr.flatten())  # [1 2 3 4 5 6]
 
 # ================================================================
 
+# .ravel() is a NumPy array method that converts a multi-dimensional array
+# into a one-dimensional (1D) array.
+
+# Unlike .flatten(), .ravel() usually returns a view of the original array,
+# making it more memory efficient.
+
+# Refer:
+# https://drive.google.com/file/d/1QCb3cmhK1I7kE4aCctLD91q9bm4tmrW6/view?usp=sharing
+
+arr = np.array([
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+])
+
+print(type(arr))     # <class 'numpy.ndarray'>
+print(arr.ravel())   # [10 20 30 40 50 60 70 80 90]
+
+# ================================================================
+
 # transpose() - It is used to reverse or permute the axes of numpy array.
 # For a 2D numpy array, it flips rows ↔ columns.
 
@@ -224,7 +244,7 @@ print(arr[0, :, 2])  # [3 6] (block 0, all rows, column 2)
 # .flat attribute
 
 # .flat is a NumPy array attribute that provides a 1-dimensional iterator
-# over all elements of an array, even if the original array has 
+# over all elements of an array, even if the original array has
 # multiple dimensions.
 
 arr = np.array([
@@ -349,7 +369,7 @@ print(np.arange(1, 6, dtype=float))  # [1. 2. 3. 4. 5.]
 # spaced numbers within a specified range,
 # including the start and the end value.
 
-# Syntax: 
+# Syntax:
 # numpy.linspace(start, stop, num=50, endpoint=True, retstep=False, dtype=None)
 
 # Refer:
@@ -404,7 +424,7 @@ print(arr3)
 # np.full() - It is used to create a numpy array of a given shape,
 # filled with a specific value.
 
-# Syntax: 
+# Syntax:
 # np.full(shape, fill_value, dtype=None)
 
 # Refer:
@@ -590,7 +610,7 @@ print(np.random.randn(2, 3))
 
 # ================================================================
 
-# Aggregation function - It helps to summarize data by reducing 
+# Aggregation function - It helps to summarize data by reducing
 # a numpy array into a single value (or along an axis).
 
 # Refer:
@@ -649,7 +669,7 @@ print(np.mean(arr, axis=1))        # Mean along rows [2. 5. 8.]
 # Arithmetic Operations with Scalars: When you perform arithmetic between
 # a numpy array and a scalar, the operation is applied element-wise.
 
-# Arithmetic Operations with Matrices: When you perform 
+# Arithmetic Operations with Matrices: When you perform
 # arithmetic between two arrays (matrices) of the same
 # shape, the operation is done element-wise.
 
@@ -824,7 +844,7 @@ x = np.array([1, 2, 3])
 y = np.array([4, 5, 6])
 
 result = x @ y
-print(result) # 32
+print(result)  # 32
 
 # 2D numpy array
 A = np.array([[1, 2],
@@ -943,4 +963,3 @@ print("3:", arr[:, ::2])
 print("4:", arr[-1, -2])
 
 # ================================================================
-

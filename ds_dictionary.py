@@ -22,6 +22,8 @@
 #   https://drive.google.com/file/d/12SRY0uo5W2G3gNQy_IFz43HjlfM5NW2U/view?usp=sharing
 # ================================================================
 
+import numpy as np
+
 # Different ways to create dictionary.
 from collections import defaultdict
 d = {}
@@ -103,6 +105,24 @@ print(two_table)
 two_table = {x: x*2 for x in range(1, 11)}
 print(two_table)
 # {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12, 7: 14, 8: 16, 9: 18, 10: 20}
+
+# ================================================================
+
+summary = {
+    'accuracy': 0.95,
+    'precision': 0.85,
+    'columns': np.array(['BMI', 'Age', 'Gender'])
+}
+
+# Get only scaler values
+d = {key:value for key, value in summary.items()
+        if not isinstance(value, np.ndarray)}
+
+for k, v in d.items():
+    print(f'{k}: {v}')
+
+# accuracy: 0.95
+# precision: 0.85
 
 # ================================================================
 
