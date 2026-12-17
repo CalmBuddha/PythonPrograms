@@ -3,3 +3,4 @@ Twitter_Sentiment_Analysis/processed_data.pkl
 __pycache__/
 twilio_demo.py
 Jupyter/Dataset/data.csv
+.vscode/
