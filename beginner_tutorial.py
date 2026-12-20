@@ -231,10 +231,11 @@ print("spa" in bird)                # True
 print("crow" not in bird)           # True
 print(bird.replace("r", "m"))       # spammow
 
-# Joins a list of strings into one string using join().
+# The join() method combines multiple strings from an iterable
+# into a single string using a specified separator.
 names = ["Rohan", "Manan", "Kamlesh"]
-print("List of names:", " ". join(names))
-# List of names: Rohan Manan Kamlesh
+print("List of names:", ", ".join(names))
+# List of names: Rohan, Manan, Kamlesh
 
 # Centers the string within a specified width using center().
 print("Python".center(10, "*"))  # **Python**
@@ -295,7 +296,7 @@ if 18 <= age < 60:
 
 # Ternary operator
 age = 12
-message = "Allowed" if age >= 18 else "Not allowed"
+message = "Allowed" if age >= 18 else "Not allowed" 
 print(message)
 
 # Logical operator (and, or, not)
