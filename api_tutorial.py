@@ -1,3 +1,9 @@
+
+# Python requests library: 
+# https://drive.google.com/file/d/1rkzIUPVvUkEaLUqZv6MGOM7pVp55Zu5_/view?usp=sharing
+
+# ======================================================================
+
 import requests
 from requests import exceptions as err
 import json
@@ -7,7 +13,6 @@ from tempfile import NamedTemporaryFile
 from io import BytesIO
 from pprint import pprint
 
-# ======================================================================
 """
 # GET a todo
 
@@ -81,8 +86,8 @@ print(data.get("numbers")[1])           # 8
 print(json.dumps(data))                 # {"user": {"name": "Ale"}, "numbers": [5, 8, 9]}
 """
 # ======================================================================
-"""
-# Errors
+""" 
+# HTTP Errors
 
 url = "https://jsonplaceholder.typicode.com/todos/999999"
 missing = requests.get(url, timeout=15)
@@ -96,7 +101,7 @@ except requests.exceptions.HTTPError:
 empty = requests.get("https://httpbin.org/status/204", timeout=15)
 empty.raise_for_status()
 print(empty.status_code, "|", len(empty.content))
-"""
+ """
 # ======================================================================
 """
 # Filter a collection
@@ -380,12 +385,12 @@ with requests.Session() as session:
     print(r1.json())  # {'cookies': {'theme': 'dark'}}
     print(r1.url)     # https://httpbin.org/cookies
 
-    print(session.cookies.get("theme")) 
+    print(session.cookies.get("theme"))  # dark 
 
     r2 = session.get("https://httpbin.org/cookies", timeout=15)
     r2.raise_for_status()
-    print(r2.json().get("cookies").get("theme"))
-    print(r2.request.headers.get("Accept"))
+    print(r2.json().get("cookies").get("theme"))  # dark
+    print(r2.request.headers.get("Accept"))       # application/json
  """
 # ======================================================================
 """ 
@@ -412,8 +417,8 @@ if matches:
 #     print(f"{key}: {value}")
  """
 # ======================================================================
-
-# Weather project
+""" 
+# Weather report mini project
 
 SEARCH = "https://geocoding-api.open-meteo.com/v1/search"
 FORECAST = "https://api.open-meteo.com/v1/forecast"
@@ -495,5 +500,7 @@ def weather_show(city):
     print("Weather by Open-Meteo (https://open-meteo.com/) | Places by GeoNames")
 
 weather_show("Pokhara")
+ """
+
 
 
