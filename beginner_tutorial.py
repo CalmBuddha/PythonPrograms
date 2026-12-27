@@ -64,6 +64,9 @@ print('\n1.1.1')
 # Help in python.
 # ==================================================
 
+# / and * in python documentation:
+# https://drive.google.com/file/d/1ZPUxPtyxVb_exkk_8O63URrcvfgOOYrM/view?usp=sharing
+
 help(print)
 
 # Shows all available methods of an object.
