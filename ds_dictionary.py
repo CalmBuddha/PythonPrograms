@@ -1,4 +1,5 @@
 # ================================================================
+#
 # Dictionary
 #
 # - Video tutorial: https://youtu.be/RcZsTI5h0kg?si=CULySuAW3ay-sfdQ
@@ -20,12 +21,17 @@
 #
 # - Dictionary Methods:
 #   https://drive.google.com/file/d/12SRY0uo5W2G3gNQy_IFz43HjlfM5NW2U/view?usp=sharing
+#
 # ================================================================
 
 import numpy as np
-
-# Different ways to create dictionary.
 from collections import defaultdict
+
+# How to create dictionary:
+# - Use dict()
+# - Use {} 
+
+# Empty dictionary is created
 d = {}
 print(d)  # {}
 
@@ -75,7 +81,7 @@ alien = {
     'speed': 'slow'
 }
 point_value = alien.get('points', 'No point value assigned.')
-print(point_value)  # No point value assigned.
+print(point_value) 
 
 # ================================================================
 
@@ -106,6 +112,17 @@ two_table = {x: x*2 for x in range(1, 11)}
 print(two_table)
 # {1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12, 7: 14, 8: 16, 9: 18, 10: 20}
 
+data = [
+    ("Alice", 85),
+    ("Bob", 72),
+    ("Charlie", 90),
+    ("David", 68),
+    ("Emma", 95)
+]
+data_dict = {x[0]: x[1] for x in data}
+print(data_dict)
+# {'Alice': 85, 'Bob': 72, 'Charlie': 90, 'David': 68, 'Emma': 95}
+
 # ================================================================
 
 summary = {
@@ -120,7 +137,6 @@ d = {key:value for key, value in summary.items()
 
 for k, v in d.items():
     print(f'{k}: {v}')
-
 # accuracy: 0.95
 # precision: 0.85
 
@@ -417,6 +433,8 @@ for username, user_info in users.items():
 
 # Default dictionary in python.
 # Refer: https://drive.google.com/file/d/1Tmufl8n_j048whJSvQfixOzmE56SU1h4/view?usp=sharing
+
+# from collections import defaultdict
 
 # Find duplicate values.
 nums = [5, 2, 8, 2, 1, 5, 9, 3, 8, 7, 1]

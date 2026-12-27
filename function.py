@@ -7,7 +7,8 @@
 # https://drive.google.com/file/d/13nur0zuXJgfrSog_Ssrbc9TpKOPNpMxu/view?usp=sharing
 # https://drive.google.com/file/d/1b7ZWfsXwBGnWwAfjPOSPFSuhDlw02nJa/view?usp=sharing
 #
-# Different parameters in function: https://drive.google.com/file/d/16lShxId-_iqRrt-k6AFdvt-1rMF7u4z3/view?usp=sharing
+# Different parameters in function: 
+# https://drive.google.com/file/d/16lShxId-_iqRrt-k6AFdvt-1rMF7u4z3/view?usp=sharing
 
 from functools import reduce
 
@@ -132,8 +133,6 @@ def describe_pet(pet_name, animal_type='dog'):
 
 describe_pet('willie')
 describe_pet(pet_name='harry', animal_type='hamster')
-
-# *args argument appear below in this python file.
 
 
 print('\n5.1 ----------------------')
@@ -376,7 +375,8 @@ print(subjects)
 print('\n16. ----------------------')
 
 
-# Higher-Order functions: https://drive.google.com/file/d/12MoU1Noe41dSuVUgmt9wxGqRY0vEmAxf/view?usp=sharing
+# Higher-Order functions: 
+# https://drive.google.com/file/d/12MoU1Noe41dSuVUgmt9wxGqRY0vEmAxf/view?usp=sharing
 
 # A Higher-Order function is a function that
 # either takes another function as an
@@ -430,7 +430,7 @@ print('\n17. ----------------------')
 
 # It is a higher-order function.
 
-nums = [1, 2, 3, 4, 5, 6]
+nums = [1, 2, 3, 4, 5, 6]  # [False, False, False, True, True, True]
 updated_nums = list(filter(lambda x: x > 3, nums))
 print(updated_nums)  # [4, 5, 6]
 
@@ -496,7 +496,8 @@ print(x)
 print('\n20. ----------------------')
 
 
-# Enumerate() : https://drive.google.com/file/d/1Wl6h8p8VvHptUoJAKmUUpdH2dnFhFa-1/view?usp=sharing
+# Enumerate() : 
+# https://drive.google.com/file/d/1Wl6h8p8VvHptUoJAKmUUpdH2dnFhFa-1/view?usp=sharing
 
 # The enumerate() function in Python is a very useful built-in function
 # that helps when iterating through a sequence (like a list, tuple,
@@ -568,7 +569,7 @@ def operate(func, x, y):
 
 
 result = operate(add, 5, 3)
-print(result)  # Output: 8v
+print(result)  # 8
 
 print('\n21.----------------------')
 
@@ -660,7 +661,6 @@ def fizz_buzz(num):
 print(fizz_buzz(15))  # fizz_buzz 
 """
 
-
 def fizz_buzz(num):
     if (num % 3 == 0) and (num % 5 == 0):
         return "fizz_buzz"
@@ -670,26 +670,36 @@ def fizz_buzz(num):
         return "buzz"
     return num
 
-
 print(fizz_buzz(15))  # fizz_buzz
 
 
 # ==========================================================
 
+# A closure allows a function to access and remember variables
+# from its enclosing scope even after the enclosing function
+# has finished execution.
+
 # nonlocal keyword can only be used inside nested function.
+
+# Code explaination:
+# https://drive.google.com/file/d/1bn_1dQMCzWCdnX_x2K7H5Nmu4w46euNm/view?usp=sharing
+
 def outer():
     x = 10
 
     def inner():
-        nonlocal x
+        nonlocal x  # closure
         x += 5
         return x
 
-    return inner
+    return inner  # return the function reference without executing it
 
+a = outer()
+b = outer()
 
-result = outer()
-
-print(result())
-print(result())
+print(a())  # 15
+print(a())  # 20
+print(b())  # 15
+print(a())  # 25
+print(b())  # 20
 

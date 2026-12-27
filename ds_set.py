@@ -1,13 +1,17 @@
 # ================================================================
 # Set
 #
-# - Unordered collection of unique items
-# - Mutable
-# - Does NOT support indexing
+# - Set contain unique values
+# - Set is unordered collection
+# - Set is mutable
+# - Doesn't support indexing
 # - Set methods: https://drive.google.com/file/d/1keYQUhVDbqEhM5rkqVor9zT3gJ34WjeY/view?usp=sharing
 # ================================================================
 
-# Creating set.
+# How to create set:
+# - Use set()
+# - Use {} - It must contain value or else it is consider a dictionary
+
 s = set()
 print(s)  # set()
 

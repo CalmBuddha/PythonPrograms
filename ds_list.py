@@ -1,17 +1,22 @@
 # ==================================================================
 # List
 # - Ordered collection of items.
-# - List contains heterogenous values.
+# - List can contain heterogenous values.
 # - Mutable (can change after creation).
 # - List Methods: https://drive.google.com/file/d/1etnELHnZi8FVfUfveT3yRaOZEUaYZ_NI/view?usp=sharing
 # ==================================================================
 
+# How to create list
+# - Use list()
+# - Use []
+
 bicycles = ['trek', 'cannondale', 'redline', 'specialized']
 print(bicycles)
 
-string = "Beaufiful"
+string = "Beautiful"
 chars = list(string)
-print(chars)  # ['B', 'e', 'a', 'u', 'f', 'i', 'f', 'u', 'l']
+print(chars)    # ['B', 'e', 'a', 'u', 'f', 'i', 'f', 'u', 'l']
+print([*string])  # ['B', 'e', 'a', 'u', 'f', 'i', 'f', 'u', 'l']
 
 numbers = list(range(20))
 print(numbers)
@@ -95,7 +100,10 @@ print(address)
 
 # ==================================================================
 
-# # Removing element from list using del keyword.
+# del keyword: 
+# https://drive.google.com/file/d/1hnx1id5dBP6dbqbcb43_wh6easf7sugd/view?usp=sharing
+
+# Removing element from list using del keyword.
 motorcycles = ['honda', 'yamaha', 'suzuki']
 del motorcycles[0]
 print(motorcycles)  # ['yamaha', 'suzuki']
@@ -203,6 +211,9 @@ print(cars)  # ['toyota', 'tesla', 'subaru', 'bmw', 'audi']
 
 # Sorting a list using sorted().
 
+# sorted():
+# https://drive.google.com/file/d/1tkboP5mGGmx90ZP-JFbH47h-BlOIi004/view?usp=sharing
+
 # To maintain the original order of a list
 # but present it in a sorted order, you can
 # use the sorted() function.
@@ -276,7 +287,8 @@ for game in games:
 
 # ==================================================================
 
-# Enumerate() : https://drive.google.com/file/d/1Wl6h8p8VvHptUoJAKmUUpdH2dnFhFa-1/view?usp=sharing
+# Enumerate():
+# https://drive.google.com/file/d/1Wl6h8p8VvHptUoJAKmUUpdH2dnFhFa-1/view?usp=sharing
 
 # The enumerate() function in Python is a very useful built-in function
 # that helps when iterating through a sequence (like a list, tuple,
@@ -348,7 +360,8 @@ print(sum(numbers))
 
 # List comprehension
 
-# Syntax: new_list = [expression for item in iterable]
+# Syntax: 
+# new_list = [expression for item in iterable]
 
 # A list comprehension lets you create a new
 # list in a single line of code.
@@ -377,16 +390,6 @@ even_nums = [num for num in range(21) if num % 2 == 0]
 print(even_nums)  
 # [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
 
-# Unpacking operator (*)
-mixed = [*range(5), *"python"]
-print(mixed)  
-# [0, 1, 2, 3, 4, 'p', 'y', 't', 'h', 'o', 'n']
-
-l1 = [1, 2]
-l2 = [4, 5]
-new_list = [*l1, 3, *l2, *"python"]
-print(new_list)  # [1, 2, 3, 4, 5, 'p', 'y', 't', 'h', 'o', 'n']
-
 even_numbers = [i for i in range(1, 51) if i % 2 == 0]
 print(f"Even numbers from 1-50: {even_numbers}")
 
@@ -394,10 +397,14 @@ print(f"Even numbers from 1-50: {even_numbers}")
 
 # Indexing in list:
 # my_list = [0, 1, 2, 3, 4]
+
+# Reverse indexing:
 # my_list = [-5, -4, -3, -2, -1]
 
-# Slicing a list.
-# Syntax: sequence[start : end : step]
+# Slicing a list
+
+# Syntax: 
+# sequence[start : end : step]
 
 players = ['charles', 'martina', 'michael', 'florence', 'eli']
 print(players[0:3])      # ['charles', 'martina', 'michael']

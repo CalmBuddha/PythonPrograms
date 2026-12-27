@@ -6,15 +6,26 @@
 # - Python is case-sensitive
 # - Variable and function names typically use snake_case
 
-# Language Features
-# - Python is dynamically typed
+# Python is dynamically typed means variable data type
+# don't need to be declared.
 
 # Learning Resources
 # - Full Course:
-#   https://youtu.be/K5KVEU3aaeQ?si=KIL0hNiZRJON5fq0
+#   https://youtube.com/playlist?list=PLDV_82RVie5s&si=UXZADMSD6rb2P1Y8
 #
 # - Primitive Types Guide:
 #   https://drive.google.com/file/d/1bUTm8mwYVHTOVzIo2LFtJcGWwgmNJN6F/view?usp=sharing
+
+# ==================================================
+
+# Prevent showing --more-- in terminal for python documentation
+
+# Type this in terminal:
+# $env:MANPAGER = "type"
+
+# Python code:
+# import pydoc
+# pydoc.pager = print
 
 # ==================================================
 
@@ -72,8 +83,7 @@ l_name = "Black"
 print("My first name is {} and my last name is {}".format(f_name, l_name))
 print("My first name is {0} and my last name is {1}".format(f_name, l_name))
 print("My last name is {1} and my first name is {0}".format(f_name, l_name))
-print("My first name is {f} and my last name is {l}".format(
-    f=f_name, l=l_name))
+print("My first name is {f} and my last name is {l}".format(f=f_name, l=l_name))
 
 # Print without adding newline.
 print("I am morgan black", end="")
@@ -165,7 +175,7 @@ age = "\"Nineteen\""    # escape character "\"
 print(age)              # "Nineteen"
 
 # Reverse the string.
-full_name = 'Arthur Morgan'
+full_name = 'Neil Armstrong'
 print(f"Original string: {full_name}")  # Arthur Morgan
 reverse_full_name = full_name[::-1]
 print(f"Reversed string: {reverse_full_name}")  # nagroM ruhtrA
@@ -196,10 +206,10 @@ print(book.istitle())   # True
 
 # f-strings (f stands for formatted)
 # {} - variable interpolation
-first_name = "bina"
+first_name = "dilip"
 last_name = "ale"
 full_name = f"{first_name} {last_name}"
-message = f"Hello! {full_name.title()}"  # Hello! Bina Ale
+message = f"Hello! {full_name.title()}"  # Hello! Dilip Ale
 print(message)
 
 animal = "peacock"
@@ -235,7 +245,6 @@ print(bird.replace("r", "m"))       # spammow
 # into a single string using a specified separator.
 names = ["Rohan", "Manan", "Kamlesh"]
 print("List of names:", ", ".join(names))
-# List of names: Rohan, Manan, Kamlesh
 
 # Centers the string within a specified width using center().
 print("Python".center(10, "*"))  # **Python**
@@ -246,7 +255,7 @@ print('\n4. ----------------------')
 
 # Numbers
 
-# Underscores in numbers
+# Underscores can be used in number for better readability
 universe_age = 14_000_000_000
 print(universe_age)  # 14000000000
 
@@ -274,6 +283,7 @@ print()
 print(round(2.7))       # 3
 print(abs(-6.7))        # 6.7
 print(math.ceil(4.2))   # 5
+print(math.floor(4.2))  # 4
 
 print()
 
@@ -317,7 +327,7 @@ print('\n5. ----------------------')
 # Type conversion
 x = input("x: ")    # user input is taken as string
 print(type(x))      
-y = int(x) + 1
+y = int(x) + 1      
 print(f"x: {x}, y: {y}")
 """
 
@@ -366,9 +376,9 @@ else:
 print('\n7. ----------------------')
 
 
-# Loops
 # For loop
 # range(start, end, step_size)
+# end index is excluded
 for number in range(1, 10, 2):
     print("Attempt ", number, number * ".")
 
@@ -532,6 +542,7 @@ print('\n13. ----------------------')
 # Unpacking operator (*) (**)
 # ==================================================
 
+# Unpack iterable object.
 mixed = [*range(5), *"Python"]
 print(mixed)  # [0, 1, 2, 3, 4, 'P', 'y', 't', 'h', 'o', 'n']
 

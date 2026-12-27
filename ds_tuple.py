@@ -2,12 +2,17 @@
 # Tuple
 #
 # - Ordered collection of items
+# - Tuple can contain heterogenous values.
 # - Immutable (cannot modify after creation)
 # - Tuple Methods: https://drive.google.com/file/d/1HtW_5unAj3fFZzyq2tRYuFZdXRuLWuwp/view?usp=sharing
 # ================================================================
 
-# Creating tuple.
 from collections import namedtuple
+
+# How to create tuple
+# - Use tuple()
+# - Use ()
+
 t = ()
 print(t)  # ()
 
@@ -50,6 +55,7 @@ dimensions = (100, 50)
 print(dimensions[0])  # 100
 print(dimensions[1])  # 50
 
+# Slicing
 point = (1, 2, 3)
 print(point[0:2])  # (1, 2)
 
@@ -115,7 +121,7 @@ print(any(t))  # False
 
 Point = namedtuple("Point", ['x', 'y'])
 p1 = Point(x=1, y=2)
-p2 = Point(x=1, y=2)
+p2 = Point(1, 2)
 
 print(p1.x)        # 1
 print(p1.y)        # 2
