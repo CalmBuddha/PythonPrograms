@@ -517,6 +517,11 @@ print(z is x)       # True
 print(z is not y)   # True
 print(x is y)       # False
 
+# Exact class match
+print(type(False) is int)    # False
+print(type(False) is bool)   # True
+
+
 print('\n12. ----------------------')
 
 # ==================================================

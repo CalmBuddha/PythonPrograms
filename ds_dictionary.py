@@ -450,3 +450,23 @@ for i, j in d.items():
 
 print(dv)  # [5, 2, 8, 1]
 
+
+# ================================================================
+
+# Dictionary equality
+
+alien1 = {
+    'color': 'green',
+    'points': 5,
+    'action': ['attack', 'evade', 'hide']
+}
+
+alien2 = {
+    'color': 'green',
+    'points': 5,
+    'action': ['attack', 'evade', 'hide']
+}
+
+print(alien1 == alien2)  # True
+
+
