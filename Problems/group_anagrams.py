@@ -1,14 +1,32 @@
 # =========================================================
 # Problem statement:
 # https://leetcode.com/problems/group-anagrams/description/
+# =========================================================
+
+# =========================================================
+# Using dictionary.
+# Time complexity: O(n * k log k)
 #
-# Learn solution from video:
+# Time complexity explaination:
+# https://drive.google.com/file/d/12CVLwxZVyErYRKBylWuY9f02TCffpuWl/view?usp=sharing
+# =========================================================
+strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
+
+grp_anags = {}  # grouped_anagrams
+for word in strs:
+    sort_word = ''.join(sorted(word))  # sorted_word
+    grp_anags.setdefault(sort_word, [])
+    grp_anags[sort_word].append(word)
+
+for grp_anag in grp_anags.values():
+    print(grp_anag)
+
+# =========================================================
+# Solution from youtube video:
 # https://youtu.be/RcZsTI5h0kg?si=E7GZKqNgFjzIX7GT
 # =========================================================
 
 from collections import defaultdict
-
-
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
         d = defaultdict(list)
@@ -22,7 +40,6 @@ class Solution:
             result.append(v)
 
         return result
-
 
 strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
 s = Solution()
