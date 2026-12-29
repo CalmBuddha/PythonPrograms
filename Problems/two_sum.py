@@ -53,7 +53,7 @@ class Solution:
 
 class Solution:
     def twoSum(self, nums: list[int], target: int):
-        idx_dict = {}  # val -> value
+        idx_dict = {}  # val -> index
 
         for i in range(len(nums)):
             difference = target - nums[i]

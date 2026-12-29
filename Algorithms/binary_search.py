@@ -6,12 +6,12 @@ def binary_search(nums, target):
     while lb <= ub:
         mid = (lb + ub) // 2
 
-        if nums[mid] == target:
-            return mid
-        elif target < nums[mid]:
-            ub = mid - 1
-        else:
+        if target < nums[mid]:
+            ub = mid -1
+        elif target > nums[mid]:
             lb = mid + 1
+        else:
+            return mid
 
     return -1
 

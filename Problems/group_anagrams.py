@@ -1,6 +1,7 @@
 # =========================================================
 # Problem statement:
 # https://leetcode.com/problems/group-anagrams/description/
+# https://neetcode.io/problems/anagram-groups/question?list=neetcode150
 # =========================================================
 
 # =========================================================
@@ -10,6 +11,7 @@
 # Time complexity explaination:
 # https://drive.google.com/file/d/12CVLwxZVyErYRKBylWuY9f02TCffpuWl/view?usp=sharing
 # =========================================================
+
 strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
 
 grp_anags = {}  # grouped_anagrams
@@ -20,6 +22,30 @@ for word in strs:
 
 for grp_anag in grp_anags.values():
     print(grp_anag)
+
+# =========================================================
+# Using dictionary and without sorting.
+# Time complexity: O(n * m)
+# =========================================================
+
+class Solution:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+        grp_ang = {}
+        for word in strs:
+            word_rep = [0] * 26  # word_representation
+            for c in word:  # character
+                word_rep[ord(c) - ord('a')] += 1
+            
+            word_rep = tuple(word_rep)
+            grp_ang.setdefault(word_rep, [])
+            grp_ang[word_rep].append(word) 
+
+        return list(grp_ang.values()) 
+
+strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
+s = Solution()
+result = s.groupAnagrams(strs)
+print(result)
 
 # =========================================================
 # Solution from youtube video:
@@ -45,3 +71,7 @@ strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
 s = Solution()
 result = s.groupAnagrams(strs)
 print(result)
+
+
+
+
