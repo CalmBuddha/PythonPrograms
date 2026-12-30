@@ -28,6 +28,9 @@ for i in range(0, n - 2):
 # 
 # Time complexity explaination:
 # https://drive.google.com/file/d/1Bkuq215TbWryHfr4orVb68Q8WisXQNOo/view?usp=sharing
+#
+# Image explaination of code:
+# https://drive.google.com/file/d/1TvYiZR5Ya9VONl84I1vy0fUV7G1CTioV/view?usp=sharing
 # ================================================================
 
 class Solution:
