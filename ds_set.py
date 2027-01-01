@@ -1,9 +1,15 @@
 # ================================================================
 # Set
 #
+# - A Hash Set is a data structure that stores unique elements
+#   using a hash table and provides fast insertion, deletion 
+#   and searching. In Python, a hash set is implemented 
+#   using the built-in Set. 
+#
 # - Set contain unique values
 # - Set is unordered collection
 # - Set is mutable
+# - Supports fast membership checking
 # - Doesn't support indexing
 # - Set methods: https://drive.google.com/file/d/1keYQUhVDbqEhM5rkqVor9zT3gJ34WjeY/view?usp=sharing
 # ================================================================

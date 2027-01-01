@@ -2,24 +2,33 @@
 # ==============================================================
 # Problem statement: 
 # https://leetcode.com/problems/longest-common-prefix?envType=problem-list-v2&envId=array
-# Time complexity: ?
+# ==============================================================
+
+# ==============================================================
+# Test case: ["flower", "flow", "flight"]
+# Test case: ["dog","racecar","car"]
+# Test case: ["cir", "car"]
+# ==============================================================
+
+# ==============================================================
+# Time complexity: O(n * m)
 # ==============================================================
 
 class Solution:
     def longestCommonPrefix(self, strs):
         min_len_str = min([len(s) for s in strs])
-        prefix = ""
+        prefix = []
 
         for i in range(min_len_str):
             ch = strs[0][i]
 
-            for word in strs[1:]:
-                if word[i] != ch:
-                    return prefix
+            for s in strs[1:]:
+                if s[i] != ch:
+                    return ''.join(prefix)
 
-            prefix += ch
+            prefix.append(ch)
 
-        return prefix
+        return ''.join(prefix)
 
 
 strs = ["flower", "flow", "flight"]
@@ -29,30 +38,26 @@ print(result)
 
 
 # ==============================================================
-# Solution using zip function.
-# Explanation: https://drive.google.com/file/d/10YJb-hZYrHEoN1BSMIr7Yk9l5TIPlbJd/view?usp=sharing
-# Time complexity: O(n)
+# Using zip function.
+# Time complexity: O(n * m)
 #
-# Test case: ["flower", "flow", "flight"]
-# Test case: ["dog","racecar","car"]
-# Test case: ["cir", "car"]
+# Explanation: https://drive.google.com/file/d/10YJb-hZYrHEoN1BSMIr7Yk9l5TIPlbJd/view?usp=sharing
 # ==============================================================
 
 class Solution:
     def longestCommonPrefix(self, strs):
-        prefix = ""
+        prefix = []
 
         for char in zip(*strs):
             if len(set(char)) != 1:
                 break
             else:
-                prefix += char[0]
+                prefix.append(char[0])
 
-        return prefix
+        return "".join(prefix)
 
 
 strs = ["flower", "flow", "flight"]
-strs = ["cir", "car"]
 
 s = Solution()
 result = s.longestCommonPrefix(strs)

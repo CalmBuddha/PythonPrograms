@@ -173,6 +173,8 @@ print(name[:5])         # Dilip
 print(name[0:7:2])      # DlpA
 print(name[2:-1])       # lip Al
 print(name[::-1])       # elA piliD
+print(name[2:2])        # ""
+         
 
 age = "\"Nineteen\""    # escape character "\"
 print(age)              # "Nineteen"
@@ -307,7 +309,16 @@ age = 22
 if 18 <= age < 60:
     print("Eligible age")
 
+# Single line if statement
+age = 22
+if age > 18: print("Vote")
+
+# Compact if-else statement
+if 5 > 10: print("yes")
+else: print("no")
+
 # Ternary operator
+# Syntax: value_if_true if condition else value_if_false
 age = 12
 message = "Allowed" if age >= 18 else "Not allowed" 
 print(message)
