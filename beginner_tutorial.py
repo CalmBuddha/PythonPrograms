@@ -19,13 +19,14 @@
 # ==================================================
 
 # Prevent showing --more-- in terminal for python documentation
-
-# Type this in terminal:
 # $env:MANPAGER = "type"
 
 # Python code:
 # import pydoc
 # pydoc.pager = print
+
+# Documentation in external editor.
+# python -m pydoc random > help.txt
 
 # ==================================================
 
@@ -397,6 +398,10 @@ for number in range(1, 10, 2):
     print("Attempt ", number, number * ".")
 
 print("")
+
+# For only iteration
+for _ in range(10):
+    print("Don't need index")
 
 # For-else loop
 condition = False

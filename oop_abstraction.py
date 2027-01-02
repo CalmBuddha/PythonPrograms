@@ -2,10 +2,10 @@
 # ABSTRACTION
 # ----------------------------
 # Abstraction means hiding complex implementation details
-# and exposing only the essential functionality to the user
+# and exposing only the essential functionality to the user.
 #
 # If a method inside an abstract class has no implementation,
-# it is automatically treated as an abstract method
+# it is automatically treated as an abstract method.
 # ----------------------------
 
 

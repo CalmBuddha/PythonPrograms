@@ -1,27 +1,31 @@
-# ---------------------------------------------------
+# ===================================================
 # OBJECT ORIENTED PROGRAMMING IN PYTHON
-# ---------------------------------------------------
+# ===================================================
 
-# Class names should be written in CamelCase
+# Class names should be written in CamelCase.
 
 # Creating an object from a class is called instantiation
-# The object you create is called an instance
+# The object you create is called an instance.
 
 # Variables accessed through an instance are called attributes
-# Functions defined inside a class are called methods
+# Functions defined inside a class are called methods.
 
 # The __init__() method is a special method that Python runs
-# automatically whenever a new instance is created
+# automatically whenever a new instance is created.
 # Always use two underscores on each side of __init__()
-# Using only one underscore prevents Python from calling it automatically
+# Using only one underscore prevents Python from calling it automatically.
 
-# The self parameter must be the first parameter of every instance method
-# Python passes the instance itself as the value of self when calling a method
-# self gives the current instance access to its attributes and methods
+# "self" is a reference to the current instance (object) of a class. 
+# It allows you to access the attributes and methods belonging
+# to that particular object.
 
-# Any variable prefixed with self becomes an instance attribute
+# The "self" parameter must be the first parameter of every instance method.
+# Python passes the current instance as the value of self when calling a method.
+# self gives the current instance access to its attributes and methods.
+
+# Any variable prefixed with "self" becomes an instance attribute.
 # Instance attributes are available to all methods in the class
-# They can also be accessed through any instance created from the class
+# They can also be accessed through any instance created from the class.
 
 # Magic methods: https://rszalski.github.io/magicmethods/
 
@@ -29,19 +33,18 @@
 print('\n1. ----------------------')
 
 
-# Creating the class
 class Point:
     # Class attribute
     default_color = "red"
 
     # Class method
-    # Automatically pass the class "Point" as "cls" argument.
+    # Automatically pass the class "Point" as "cls" argument
     @classmethod
     def zero(cls):
         return cls(0, 0)
 
     # Magic method
-    # Self is a reference to the current object.
+    # Self is a reference to the current object of the class
     def __init__(self, x, y):
         # Instance attributes
         self.x = x
@@ -637,12 +640,14 @@ print(product._Product__price)  # 400
 print('\n11. ----------------------')
 
 
-# --------------------------
+# =============================
 # PROPERTY METHOD
-# --------------------------
+# =============================
 # - Syntax: property(fget=None, fset=None, fdel=None, doc=None)
-# - Refer: https://drive.google.com/file/d/1ry6BJeJNN50NLPX-XbkuJYjFibOwTwhw/view?usp=sharing
-# --------------------------
+#
+# - Refer: 
+# - https://drive.google.com/file/d/1ry6BJeJNN50NLPX-XbkuJYjFibOwTwhw/view?usp=sharing
+# =============================
 
 class Product:
     def __init__(self, price):

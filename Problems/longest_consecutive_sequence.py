@@ -33,6 +33,9 @@
 # ==============================================================
 # Using hash set.
 # Time complexity: O(n)
+#
+# Time complexity explaination:
+# https://drive.google.com/file/d/1lKAkoZj4aOq-SNTV4h7F-T3Ny2N4M6R0/view?usp=sharing
 # ==============================================================
 
 class Solution:

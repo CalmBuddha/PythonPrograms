@@ -1,25 +1,25 @@
 class Person:
     def __init__(self, name, age):
-        self._name = name      # protected attribute
+        self._name = name  # protected attribute
         self._age = age
 
-    # Getter for name
+    # Getter
     # @property converts the method name() into a property of the class.
     @property
     def name(self):
         return self._name
 
-    # Setter for name
+    # Setter
     @name.setter
-    def name(self, value):   # Method name must match property name
+    def name(self, value):   # Getter and Setter method name must match
         self._name = value
 
-    # Getter for age
+    # Getter
     @property
     def age(self):
         return self._age
 
-    # Setter for age
+    # Setter
     @age.setter
     def age(self, value):
         self._age = value
